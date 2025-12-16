@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Git — список команд</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+        .column {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 33%;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            margin-top: 0;
+            font-size: 18px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Основні команди Git</h1>
+</header>
+
+<div class="container">
+
+    <div class="column">
+        <h2>Робота з репозиторієм</h2>
+        <ul>
+            <li><code>git init</code> — ініціалізація репозиторію</li>
+            <li><code>git clone</code> — клонування репозиторію</li>
+            <li><code>git status</code> — перевірка стану</li>
+        </ul>
+    </div>
+
+    <div class="column">
+        <h2>Коміти та гілки</h2>
+        <ul>
+            <li><code>git add</code> — додати файли до індексу</li>
+            <li><code>git commit</code> — створити коміт</li>
+            <li><code>git branch</code> — список гілок</li>
+            <li><code>git checkout</code> — перемикання гілок</li>
+        </ul>
+    </div>
+
+    <div class="column">
+        <h2>Віддалені репозиторії</h2>
+        <ul>
+            <li><code>git remote add</code> — підключення GitHub</li>
+            <li><code>git push</code> — відправка змін</li>
+            <li><code>git pull</code> — отримання змін</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
